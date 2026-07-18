@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Majestic HUD</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Top Right Corner -->
+    <div class="top-right-container">
+        <div class="server-logo">
+            <div class="multiplier-badge">2X</div>
+            <img src="img/mainlogo.png" alt="Server Logo" class="main-logo">
+        </div>
+        <div class="id-player-display">
+            <span class="id-text">ID <span id="playerId">1</span></span>
+            <span class="separator">·</span>
+            <span class="session-code" id="sessionCode">#125</span>
+            <i class="fa-solid fa-users player-icon"></i>
+            <span class="player-count" id="playerCount">2</span>
+        </div>
+        <div class="player-info">
+            <div class="weapon-info" id="weaponInfo" style="display: none;">
+                <span id="weaponAmmo">0/0</span>
+                <i class="fa-solid fa-gun" id="weaponIcon"></i>
+            </div>
+            <div class="wanted-stars" id="wantedStars" style="display: none;">
+                <i class="fa-solid fa-star" id="star1"></i>
+                <i class="fa-solid fa-star" id="star2"></i>
+                <i class="fa-solid fa-star" id="star3"></i>
+                <i class="fa-solid fa-star" id="star4"></i>
+                <i class="fa-solid fa-star" id="star5"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="keybinds-panel" id="keybindsPanel">
+        <div class="keybind-row">
+            <span class="keybind-label">Menu</span>
+            <span class="keybind-key">F2</span>
+        </div>
+        <div class="keybind-row">
+            <span class="keybind-label">Inventory</span>
+            <span class="keybind-key">I</span>
+        </div>
+        <div class="keybind-row">
+            <span class="keybind-label">Phone</span>
+            <span class="keybind-key">↑</span>
+        </div>
+        <div class="keybind-row">
+            <span class="keybind-label">Voice Chat</span>
+            <span class="keybind-key">N</span>
+        </div>
+        <div class="keybind-row">
+            <span class="keybind-label">Interact</span>
+            <span class="keybind-key">G</span>
+        </div>
+        <div class="keybind-row">
+            <span class="keybind-label">Hide Tips</span>
+            <span class="keybind-key">F6</span>
+        </div>
+    </div>
+
+    <div class="settings-ui" id="settingsUI" style="display: none;">
+        <div class="settings-container">
+            <div class="settings-header">
+                <h2>HUD Settings</h2>
+                <button class="close-btn" onclick="closeSettings()">×</button>
+            </div>
+            <div class="settings-content">
+                <div class="setting-item">
+                    <label>Keybinds Panel</label>
+                    <button class="toggle-btn" id="keybindsToggle" onclick="toggleKeybinds()">
+                        <span class="toggle-text">ON</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="info-panel">
+        <div class="info-row">
+            <i class="fa-solid fa-wallet info-icon"></i>
+            <span class="info-text" id="bankMoney">50</span>
+        </div>
+        <div class="info-row">
+            <i class="fa-solid fa-clock info-icon"></i>
+            <span class="info-text" id="timeDate">06:22 | 28.02.2025</span>
+        </div>
+        <div class="info-row">
+            <i class="fa-solid fa-location-dot info-icon"></i>
+            <div class="location-text">
+                <div class="location-main" id="streetName">East Galileo Avenue</div>
+                <div class="location-sub" id="zoneName">Galileo Observatory</div>
+            </div>
+        </div>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
